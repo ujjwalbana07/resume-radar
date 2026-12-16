@@ -60,7 +60,7 @@ def test_build_pages_output(tmp_path):
     config = json.loads((site / "browser-mode.json").read_text())
     assert config["mode"] == "browser" and config["modules"] == BROWSER_MODULES
     assert all((site / "py" / "app" / name).is_file() for name in BROWSER_MODULES)
-    # Relative asset paths so the site works under /resume-radar/ on GitHub Pages.
+    # Relative asset paths so the site works under /resumelens/ on GitHub Pages.
     assert 'href="/static' not in (site / "index.html").read_text()
 
 

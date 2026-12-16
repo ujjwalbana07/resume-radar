@@ -22,7 +22,7 @@ the specific job.
 | Frontend | Plain HTML, CSS and ES-module JavaScript (no build step, no external JS) |
 | Storage | None - files are processed in memory and discarded |
 | Tests | 40 pytest tests |
-| Live site | https://ujjwalbana07.github.io/resume-radar/ (GitHub Pages, Python runs in the browser via Pyodide) |
+| Live site | https://ujjwalbana07.github.io/resumelens/ (GitHub Pages, Python runs in the browser via Pyodide) |
 | Deploy | GitHub Pages workflow, Render blueprint, Dockerfile, Procfile, GitHub Actions CI |
 
 **Design choices:**
@@ -91,7 +91,7 @@ flowchart TD
 ## 3. Folder structure
 
 ```
-resume-radar/
+resumelens/
 ├── app/
 │   ├── __init__.py      version
 │   ├── main.py          FastAPI app factory and routes
@@ -314,7 +314,7 @@ Errors: `400` (validation / unreadable file), `413` (too large), `429` (rate lim
   12 browser-safe modules listed in `BROWSER_MODULES` to `_site/py/app/`, and writes
   `browser-mode.json` (Pyodide version, packages, module list), `sample.json` and
   `.nojekyll`. Asset paths in `index.html` are relative, so the site works under
-  `/resume-radar/`.
+  `/resumelens/`.
 - **`.github/workflows/pages.yml`** runs the build on every push to `main` and deploys it
   with `actions/upload-pages-artifact` + `actions/deploy-pages`.
 - A test (`test_browser_modules_only_use_stdlib_and_pypdf`) guarantees nothing shipped to
