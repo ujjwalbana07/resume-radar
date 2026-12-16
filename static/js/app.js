@@ -200,7 +200,7 @@ function renderCoach(errorMessage = "") {
         enabled
           ? "Let Claude rewrite your weakest bullets for this job and draft a tailored summary. It never invents experience."
           : state.config?.mode === "browser"
-            ? 'This version runs entirely in your browser. The AI coach (Claude-written bullet rewrites and a tailored summary) needs the server version with an API key - see the <a href="https://github.com/ujjwalbana/resume-radar#quick-start" target="_blank" rel="noopener">README</a>.'
+            ? 'This version runs entirely in your browser. The AI coach (Claude-written bullet rewrites and a tailored summary) needs the server version with an API key - see the <a href="https://github.com/ujjwalbana07/resume-radar#quick-start" target="_blank" rel="noopener">README</a>.'
             : "The AI coach is off on this server. Add an ANTHROPIC_API_KEY to unlock Claude-written bullet rewrites and a tailored summary."
       }</p></div>`;
   if (enabled && !state.coach && !state.coachLoading) head += '<button type="button" class="btn primary" id="coachBtn">Rewrite with AI</button>';

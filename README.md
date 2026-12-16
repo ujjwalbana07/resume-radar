@@ -1,6 +1,6 @@
 # 📡 ResumeRadar
 
-Maintained by [Ujjwal Bana](https://github.com/ujjwalbana).
+Maintained by [Ujjwal Bana](https://github.com/ujjwalbana07).
 
 **Check how well your resume matches a job description, and get told exactly what to fix.**
 
@@ -11,14 +11,14 @@ an ATS-style quality review and line-by-line bullet feedback. An optional AI coa
 
 Free, private and no sign-up.
 
-### 🔗 Live demo: **[ujjwalbana.github.io/resume-radar](https://ujjwalbana.github.io/resume-radar/)**
+### 🔗 Live demo: **[ujjwalbana07.github.io/resume-radar](https://ujjwalbana07.github.io/resume-radar/)**
 
 The live demo runs **100% in your browser**: the Python analysis engine is loaded with
 [Pyodide](https://pyodide.org) (Python compiled to WebAssembly), so your resume never
 leaves your device.
 
-[![CI](https://github.com/ujjwalbana/resume-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/ujjwalbana/resume-radar/actions/workflows/ci.yml)
-[![Pages](https://github.com/ujjwalbana/resume-radar/actions/workflows/pages.yml/badge.svg)](https://github.com/ujjwalbana/resume-radar/actions/workflows/pages.yml)
+[![CI](https://github.com/ujjwalbana07/resume-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/ujjwalbana07/resume-radar/actions/workflows/ci.yml)
+[![Pages](https://github.com/ujjwalbana07/resume-radar/actions/workflows/pages.yml/badge.svg)](https://github.com/ujjwalbana07/resume-radar/actions/workflows/pages.yml)
 
 ![ResumeRadar match report](docs/screenshots/report.jpg)
 
@@ -49,7 +49,7 @@ leaves your device.
 Requires **Python 3.10+**.
 
 ```bash
-git clone https://github.com/ujjwalbana/resume-radar.git
+git clone https://github.com/ujjwalbana07/resume-radar.git
 cd resume-radar
 python -m venv .venv
 ```
@@ -75,7 +75,7 @@ To enable the AI coach, copy `.env.example` to `.env` and add your `ANTHROPIC_AP
 
 | | Browser version (GitHub Pages) | Server version (FastAPI) |
 |---|---|---|
-| Where | [ujjwalbana.github.io/resume-radar](https://ujjwalbana.github.io/resume-radar/) | `python run.py`, Docker, Render… |
+| Where | [ujjwalbana07.github.io/resume-radar](https://ujjwalbana07.github.io/resume-radar/) | `python run.py`, Docker, Render… |
 | How it works | Pyodide runs the Python engine in the browser | Browser sends the resume to the Python API |
 | Hosting | Free static hosting, always on | Needs a Python host |
 | AI coach | Not available (needs a secret API key) | Available with `ANTHROPIC_API_KEY` |
@@ -95,7 +95,7 @@ python -m http.server -d _site 8020
 ```
 
 **Render (server version with AI coach):**
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ujjwalbana/resume-radar)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ujjwalbana07/resume-radar)
 - sign in with GitHub, optionally paste an `ANTHROPIC_API_KEY`, and click **Apply**.
 
 **Docker (anywhere):**

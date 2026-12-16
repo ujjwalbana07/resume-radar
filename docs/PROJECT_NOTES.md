@@ -22,7 +22,7 @@ the specific job.
 | Frontend | Plain HTML, CSS and ES-module JavaScript (no build step, no external JS) |
 | Storage | None - files are processed in memory and discarded |
 | Tests | 40 pytest tests |
-| Live site | https://ujjwalbana.github.io/resume-radar/ (GitHub Pages, Python runs in the browser via Pyodide) |
+| Live site | https://ujjwalbana07.github.io/resume-radar/ (GitHub Pages, Python runs in the browser via Pyodide) |
 | Deploy | GitHub Pages workflow, Render blueprint, Dockerfile, Procfile, GitHub Actions CI |
 
 **Design choices:**

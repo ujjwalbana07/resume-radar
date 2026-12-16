@@ -1,7 +1,7 @@
 name: Deploy to GitHub Pages
 
 # Builds the browser-only version (Python runs in the browser via Pyodide)
-# and publishes it to https://ujjwalbana.github.io/resume-radar/
+# and publishes it to https://ujjwalbana07.github.io/resume-radar/
 on:
   push:
     branches: [main]
