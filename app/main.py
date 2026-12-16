@@ -30,7 +30,7 @@ from .security import BodySizeLimitMiddleware, RateLimiter, SecurityHeadersMiddl
 from .service import UserError, run_analysis
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
-logger = logging.getLogger("resumeradar")
+logger = logging.getLogger("resumelens")
 
 
 class CoachRequest(BaseModel):
@@ -48,7 +48,7 @@ def create_app(settings: Settings | None = None, coach: Coach | None = None) -> 
     coach_limiter = RateLimiter(settings.coach_per_minute)
 
     app = FastAPI(
-        title="ResumeRadar API",
+        title="ResumeLens API",
         version=__version__,
         description="Match a resume against a job description and get actionable feedback.",
         docs_url="/api/docs",
@@ -57,7 +57,7 @@ def create_app(settings: Settings | None = None, coach: Coach | None = None) -> 
     )
     app.add_middleware(BodySizeLimitMiddleware, max_bytes=settings.max_upload_bytes + 512 * 1024)
     app.add_middleware(SecurityHeadersMiddleware)
-    logger.info("ResumeRadar v%s starting (AI coach %s)", __version__, "ON" if coach else "OFF")
+    logger.info("ResumeLens v%s starting (AI coach %s)", __version__, "ON" if coach else "OFF")
 
     def limit(limiter: RateLimiter, request: Request) -> None:
         allowed, retry_after = limiter.hit(client_ip(request, settings.trust_proxy))

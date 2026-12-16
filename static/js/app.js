@@ -1,4 +1,4 @@
-// ResumeRadar front-end controller: input handling, API calls, results and the AI coach.
+// ResumeLens front-end controller: input handling, API calls, results and the AI coach.
 
 import { createEngine } from "./engine.js?v=1.1.1";
 import { esc, renderReport } from "./render.js";
@@ -67,7 +67,7 @@ $("themeBtn").addEventListener("click", () => {
   const next = currentTheme() === "dark" ? "light" : "dark";
   document.documentElement.setAttribute("data-theme", next);
   try {
-    localStorage.setItem("resumeradar:theme", next);
+    localStorage.setItem("resumelens:theme", next);
   } catch {
     /* ignore */
   }
@@ -271,7 +271,7 @@ $("downloadBtn").addEventListener("click", () => {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `resumeradar-report-${new Date().toISOString().slice(0, 10)}.md`;
+  a.download = `resumelens-report-${new Date().toISOString().slice(0, 10)}.md`;
   document.body.appendChild(a);
   a.click();
   a.remove();

@@ -1,10 +1,10 @@
-# 📡 ResumeRadar
+# 📡 ResumeLens
 
 Maintained by [Ujjwal Bana](https://github.com/ujjwalbana07).
 
 **Check how well your resume matches a job description, and get told exactly what to fix.**
 
-Upload your resume (PDF, DOCX or TXT), paste a job post, and ResumeRadar gives you a
+Upload your resume (PDF, DOCX or TXT), paste a job post, and ResumeLens gives you a
 match score, the must-have skills you're missing, keyword gaps, experience/degree checks,
 an ATS-style quality review and line-by-line bullet feedback. An optional AI coach
 (Claude) rewrites your weakest bullets for the job.
@@ -20,12 +20,12 @@ leaves your device.
 [![CI](https://github.com/ujjwalbana07/resume-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/ujjwalbana07/resume-radar/actions/workflows/ci.yml)
 [![Pages](https://github.com/ujjwalbana07/resume-radar/actions/workflows/pages.yml/badge.svg)](https://github.com/ujjwalbana07/resume-radar/actions/workflows/pages.yml)
 
-![ResumeRadar match report](docs/screenshots/report.jpg)
+![ResumeLens match report](docs/screenshots/report.jpg)
 
 <table>
   <tr>
     <td width="62%"><img src="docs/screenshots/ai-coach.jpg" alt="AI coach suggestions"></td>
-    <td><img src="docs/screenshots/mobile-light.jpg" alt="ResumeRadar on a phone"></td>
+    <td><img src="docs/screenshots/mobile-light.jpg" alt="ResumeLens on a phone"></td>
   </tr>
 </table>
 

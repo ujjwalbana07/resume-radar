@@ -1,4 +1,4 @@
-// Renders a ResumeRadar report (the JSON from /api/analyze) into the results section.
+// Renders a ResumeLens report (the JSON from /api/analyze) into the results section.
 // All user/derived text goes through esc() before it touches innerHTML.
 
 export function esc(value) {

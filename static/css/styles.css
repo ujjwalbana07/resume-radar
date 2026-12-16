@@ -1,4 +1,4 @@
-/* ResumeRadar styles - tokens on :root, dark theme via OS setting or [data-theme]. */
+/* ResumeLens styles - tokens on :root, dark theme via OS setting or [data-theme]. */
 
 :root {
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;

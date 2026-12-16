@@ -1,4 +1,4 @@
-"""Build the static GitHub Pages version of ResumeRadar into ./_site
+"""Build the static GitHub Pages version of ResumeLens into ./_site
 
 GitHub Pages can only host static files, so this build ships the front-end plus the
 pure-Python analysis modules. In the browser, Pyodide (Python compiled to

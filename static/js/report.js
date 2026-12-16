@@ -3,7 +3,7 @@
 export function reportToMarkdown(report, coach) {
   const lines = [];
   const date = new Date().toLocaleDateString();
-  lines.push(`# ResumeRadar match report`, "", `_Generated ${date}_`, "");
+  lines.push(`# ResumeLens match report`, "", `_Generated ${date}_`, "");
   lines.push(`## Overall: ${report.score}/100 - ${report.label}`, "", report.summary, "");
 
   lines.push("| Part | Score | Weight | Detail |", "|---|---|---|---|");

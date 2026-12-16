@@ -15,7 +15,7 @@ from typing import Any
 import anthropic
 from pydantic import BaseModel, ValidationError
 
-logger = logging.getLogger("resumeradar.coach")
+logger = logging.getLogger("resumelens.coach")
 
 # Server-side refusal fallback ("default" form): if a safety classifier declines
 # the request, the API retries it on a recommended fallback model in the same call.

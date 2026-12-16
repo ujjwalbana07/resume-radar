@@ -1,13 +1,13 @@
-# ResumeRadar - Project Notes & Code Guide
+# ResumeLens - Project Notes & Code Guide
 
-These notes explain what ResumeRadar does, how the analysis works, and what every
+These notes explain what ResumeLens does, how the analysis works, and what every
 module contains.
 
 ---
 
 ## 1. Summary
 
-**ResumeRadar** is a Python web app that compares a resume with a job description. It
+**ResumeLens** is a Python web app that compares a resume with a job description. It
 returns a 0-100 match score with a breakdown, skill and keyword gaps, experience and
 degree checks, 15 resume-quality checks, bullet-by-bullet feedback and a prioritised
 list of recommendations. An optional AI coach uses Claude to rewrite weak bullets for
@@ -278,7 +278,7 @@ system at `path`; Python reads and deletes it, runs `run_analysis` and returns J
   `browser-mode.json` (GitHub Pages build), otherwise `ServerEngine`.
   - `ServerEngine` calls `api/config`, `api/sample`, `api/analyze`, `api/coach`.
   - `BrowserEngine.warmUp()` loads Pyodide from the jsDelivr CDN, installs `pypdf` with
-    `micropip`, writes the ResumeRadar modules into Pyodide's file system and imports
+    `micropip`, writes the ResumeLens modules into Pyodide's file system and imports
     `app.browser`. It starts in the background on page load (≈10 MB the first time,
     cached afterwards) and reports progress through `onStatus`.
     `analyze()` writes an uploaded file to `/tmp` and calls `analyze_json`.

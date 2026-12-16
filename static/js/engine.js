@@ -113,7 +113,7 @@ class BrowserEngine {
     const micropip = py.pyimport("micropip");
     for (const pkg of this.cfg.packages) await micropip.install(pkg);
 
-    this.onStatus("loading", "Loading ResumeRadar…");
+    this.onStatus("loading", "Loading ResumeLens…");
     py.FS.mkdirTree("/home/pyodide/app");
     await Promise.all(
       this.cfg.modules.map(async (name) => {

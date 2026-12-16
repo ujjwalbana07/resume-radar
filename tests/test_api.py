@@ -66,7 +66,7 @@ def test_meta_routes(client):
     sample = client.get("/api/sample").json()
     assert "Alex Morgan" in sample["resume"] and "Northwind" in sample["job"]
     page = client.get("/")
-    assert page.status_code == 200 and "ResumeRadar" in page.text
+    assert page.status_code == 200 and "ResumeLens" in page.text
     assert "default-src 'self'" in page.headers["content-security-policy"]
     assert client.head("/").status_code == 200
     assert client.get("/static/js/app.js").status_code == 200
